@@ -4,8 +4,8 @@ RUN apt-get update && apt-get install -y ffmpeg imagemagick webp && apt-get clea
 
 WORKDIR /app
 
-COPY package.json ./
-RUN npm install --legacy-peer-deps --no-audit --no-fund
+COPY package*.json ./
+RUN npm install --legacy-peer-deps
 
 COPY . .
 

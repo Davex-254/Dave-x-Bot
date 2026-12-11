@@ -1,69 +1,66 @@
+<div align="center">
+
 # DAVE-X
 
-A multi-platform launcher for the **DAVE-X WhatsApp Bot** — built for straightforward deployment and always-on operation.
+**A fast, simple WhatsApp bot — host it anywhere in minutes.**
 
-<p align="center">
-  <a href="https://github.com/Davex-254/DAVE-X">
-    <img src="https://img.shields.io/badge/GitHub-Davex--254%2FDAVE--X-181717?style=for-the-badge&logo=github" alt="GitHub">
-  </a>
-  <a href="https://github.com/Davex-254/DAVE-X/archive/refs/heads/main.zip">
-    <img src="https://img.shields.io/badge/Download-ZIP-2ea44f?style=for-the-badge&logo=github" alt="Download ZIP">
-  </a>
-</p>
+[![Node](https://img.shields.io/badge/Node-%E2%89%A522-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
+[![Platform](https://img.shields.io/badge/Platform-Anywhere-111111?style=flat-square)](#deploy)
+[![Channel](https://img.shields.io/badge/WhatsApp-Channel-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://whatsapp.com/channel/0029VbBg1P04dTnHggguA719)
+
+</div>
 
 ---
 
-## 🌐 Session Servers
+## Get your session
 
-<table>
-<tr>
-<td align="center" width="50%">
-  <b>Server 1 — Dave Tech</b><br>
-  <sub>Primary session service</sub><br><br>
-  <a href="https://davextechwebservice.zone.id/main">
-    <img src="https://img.shields.io/badge/Open_Server_1-6f42c1?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Open Server 1">
-  </a>
-</td>
-<td align="center" width="50%">
-  <b>Server 2 — Render</b><br>
-  <sub>Backup session service</sub><br><br>
-  <a href="https://session-incr.onrender.com/">
-    <img src="https://img.shields.io/badge/Open_Server_2-6f42c1?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Open Server 2">
-  </a>
-</td>
-</tr>
-</table>
+Pair your number and copy the session ID:
 
----
+**[Get Session ID](https://session-incr.onrender.com/)**
 
-## 🚀 One-Click Deploy
+## Deploy
 
-| Platform | Deploy |
+| Platform | |
 |---|---|
-| **Heroku** | [Deploy to Heroku](https://www.heroku.com/deploy?template=https%3A%2F%2Fgithub.com%2FDavex-254%2FDAVE-X%2Ftree%2Fmain) |
-| **Render** | [Deploy on Render](https://render.com/deploy?repo=https://github.com/Davex-254/DAVE-X) |
-| **Railway** | [Deploy on Railway](https://railway.app/new/template?template=https://github.com/Davex-254/DAVE-X) |
-| **Koyeb** | [Deploy on Koyeb](https://app.koyeb.com/deploy?type=git&repository=github.com/Davex-254/DAVE-X) |
-| **Replit** | [Open in Replit](https://replit.com/github/Davex-254/DAVE-X) |
+| Heroku | [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy) |
+| Railway | [![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/new) |
+| Render | [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy) |
+| Koyeb | [![Deploy to Koyeb](https://www.koyeb.com/static/images/deploy/button.svg)](https://app.koyeb.com/deploy) |
+| Replit | [![Run on Replit](https://replit.com/badge/github/Davex-254/DAVE-X)](https://replit.com/github/Davex-254/DAVE-X) |
+
+Panels and VPS work too — upload the files, set your session, start.
+
+## Setup
+
+Set one variable and start:
+
+```env
+SESSION_ID=your-session-id-here
+```
+
+On Heroku, Railway, Render, Koyeb and Fly.io, add `SESSION_ID` in the platform's environment variables. On a panel or VPS, put it in `.env`.
+
+That's it. The launcher downloads the bot, installs what it needs, and keeps it updated automatically.
+
+## Features
+
+- 680+ commands — downloads, AI, group tools, stickers, games and more
+- Auto-updates, no manual reinstalls
+- Lightweight — runs on small free servers
+- View-once recovery, antidelete, antiedit
+- Rich mini-apps inside chat
+
+## Links
+
+- [WhatsApp Channel](https://whatsapp.com/channel/0029VbBg1P04dTnHggguA719)
+- [DAVE-X-ULTRA](https://github.com/Davex-254/DAVE-X-ULTRA)
+- [Host](https://davextechhost.zone.id)
+- [APIs](https://obitotechapis.devs.surf)
 
 ---
 
-## ⚙️ Setup
+<div align="center">
 
-**Required environment variable:**
+Developed by **Dave Tech**
 
-| Variable | Required | Description |
-|---|---:|---|
-| `SESSION_ID` | ✅ Yes | Your DAVE-X session credential. Must begin with `DAVE-X:~`. |
-
-For local hosting, place it in a `.env` file at the project root. **Never commit credentials** to GitHub or share them in a ZIP.
-
----
-
-## 💻 Local Run
-
-```bash
-git clone https://github.com/Davex-254/DAVE-X.git
-cd DAVE-X
-npm install --legacy-peer-deps
-npm start
+</div>
